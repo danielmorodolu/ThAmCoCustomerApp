@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../build/ThAmCoCustomerApp.props" />
-</Project>
